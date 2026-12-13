@@ -151,7 +151,7 @@ The [daily garden Action](.github/workflows/garden.yml) refreshes the artwork ar
 <!-- RAGHAV_FACT_START -->
 <a name="raghav-fact-of-the-day"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/facts/fact-mobile-dark.svg?day=2026-12-12"><source media="(prefers-color-scheme: dark)" srcset="assets/facts/fact-dark.svg?day=2026-12-12"><source media="(max-width: 600px)" srcset="assets/facts/fact-mobile-light.svg?day=2026-12-12"><img src="assets/facts/fact-light.svg?day=2026-12-12" width="100%" alt="Raghav Fact of the Day, 2026-12-12 IST. Playful developer joke: Raghav’s rubber duck now lists ‘senior debugging consultant’ on its résumé." /></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/facts/fact-mobile-dark.svg?day=2026-12-13"><source media="(prefers-color-scheme: dark)" srcset="assets/facts/fact-dark.svg?day=2026-12-13"><source media="(max-width: 600px)" srcset="assets/facts/fact-mobile-light.svg?day=2026-12-13"><img src="assets/facts/fact-light.svg?day=2026-12-13" width="100%" alt="Raghav Fact of the Day, 2026-12-13 IST. Playful developer joke: Raghav’s AI agents held a meeting. They assigned him the action items." /></picture>
 </p>
 <!-- RAGHAV_FACT_END -->
 
